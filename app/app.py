@@ -117,7 +117,7 @@ def home():
         }}
 
         .pipeline {{
-          margin-top: 50px;
+          margin-top: 49px;
           padding: 26px;
           border-radius: 16px;
           border: 1px solid #1e293b;
